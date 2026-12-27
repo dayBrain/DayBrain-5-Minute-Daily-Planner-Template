@@ -32,12 +32,12 @@ daybrain-daily-planner.pdf  — Printable A4 PDF (2 pages)
 
 ## Want this done automatically?
 
-This template is the manual version of what [DayBrain](https://daybra.in) does automatically.
+Part of the free resources from [Daybrain Systems](https://systems.daybra.in/resources).
 
 A 5-minute AI conversation every morning replaces this entire template — prioritising your tasks, checking your calendar, and building your plan automatically. Every evening it reviews the day with you.
 
-**[Start your free 7-day trial at daybra.in](https://daybra.in)** £3.99/month after trial.
+**[Profit & Progress — the 8-week system](https://daybra.in)** 
 
 ---
 
-*Built by [DayBrain](https://daybra.in) · Web & Android · [Privacy Policy](https://daybra.in/privacy.html)*
+*Built by [Daybrain Systems](https://systems.daybra.in) · [Free resources](https://systems.daybra.in/resources) · [Privacy](https://systems.daybra.in/privacy)*
